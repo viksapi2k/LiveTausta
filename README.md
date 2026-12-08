@@ -23,8 +23,8 @@ LiveTausta is a fork of [LiveWallpaperMacOS](https://github.com/thusvill/LiveWal
 ## What works in the current development build
 
 - **Local wallpapers:** Import MP4 and MOV files, organize them with Favorites and Collections, and adjust wallpaper settings from the inspector.
-- **Display controls:** See your monitor layout and wallpaper previews, configure displays independently, and rotate a wallpaper by 0°, 90°, 180°, or 270° without re-encoding the source video.
-- **Native interface:** A SwiftUI sidebar, a gallery that uses the full width until a wallpaper is selected, and grouped settings styled after macOS System Settings.
+- **Display controls:** See your monitor layout and wallpaper previews, configure displays independently.
+- **Native interface:** A SwiftUI sidebar, a grouped settings styled after macOS System Settings.
 - **Discover:** Search and preview videos from Wikimedia Commons in a native catalog, then download supported media into the library without applying it automatically. Imports are limited to compatible media with identifiable eligible licenses and retain source and attribution information.
 - **Optional 30 FPS playback:** Create a cached copy at up to 30 FPS while preserving the original file. The mode is not a guarantee of lower power consumption.
 
