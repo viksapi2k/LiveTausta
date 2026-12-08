@@ -1,100 +1,57 @@
+# LiveTausta
 
-# LiveWallpaper App for MacOS 14+
+Live video wallpapers for macOS, with a native gallery and per-display controls.
 
-**Languages:** English | [简体中文](README.zh-Hans.md)
+> **Project status: private development.** LiveTausta is not publicly available yet. The project will be published once its maintainer is confident that the core features work as intended. There is no release date or public download at this stage.
 
+LiveTausta is a fork of [LiveWallpaperMacOS](https://github.com/thusvill/LiveWallpaperMacOS), not a new wallpaper engine. Under the hood, it keeps the original project's macOS wallpaper daemon and AVFoundation playback, then extends them with a SwiftUI interface, a wallpaper library, per-display previews and controls, and a native Discover catalog.
 
-  <img src="https://img.shields.io/github/downloads/thusvill/LiveWallpaperMacOS/total?style=for-the-badge&logo=github&color=d97706&label=total.%20downloads" alt="Total Downloads" width="200">
+## Screenshots
 
+- **My Library / display setup:**
 
-![Roller](./asset/livewall.png)
+<img width="1106" height="748" alt="wallpaper-inspector" src="https://github.com/user-attachments/assets/deced7b3-f094-4d59-be17-f7c95563ad90" />
 
+- **Discover:**
 
-This is an open-source live wallpaper application for MacOS 14+
+<img width="1106" height="748" alt="discover-earlier-build" src="https://github.com/user-attachments/assets/8709b51e-f162-47da-a500-ca007449ad45" />
 
-## Install using brew
+- **Settings:** [Screenshot to be added]
 
-Run this on terminal `brew tap thusvill/livewallpaper && brew install --cask livewallpaper`
+<img width="1106" height="748" alt="settings" src="https://github.com/user-attachments/assets/a1ca3ea8-8eec-4df5-ba3f-5ebbd5a0be3f" />
 
-## Installation(Compile from source)
-- macOS 14+
-- git
-- Xcode
-- Cmake
-  
-Run this:
-```bash
-git clone --single-branch --branch ObjectiveC https://github.com/thusvill/LiveWallpaperMacOS.git && cd LiveWallpaperMacOS && mkdir -p build && cd build && cmake .. && make -j$(sysctl -n hw.ncpu) 
-```
+## What works in the current development build
 
-## Guide for DMG Installation
+- **Local wallpapers:** Import MP4 and MOV files, organize them with Favorites and Collections, and adjust wallpaper settings from the inspector.
+- **Display controls:** See your monitor layout and wallpaper previews, configure displays independently, and rotate a wallpaper by 0°, 90°, 180°, or 270° without re-encoding the source video.
+- **Native interface:** A SwiftUI sidebar, a gallery that uses the full width until a wallpaper is selected, and grouped settings styled after macOS System Settings.
+- **Discover:** Search and preview videos from Wikimedia Commons in a native catalog, then download supported media into the library without applying it automatically. Imports are limited to compatible media with identifiable eligible licenses and retain source and attribution information.
+- **Optional 30 FPS playback:** Create a cached copy at up to 30 FPS while preserving the original file. The mode is not a guarantee of lower power consumption.
 
-> [!IMPORTANT]
-> ## Fix “LiveWallpaper.app” is corrupted and cannot be opened. It is recommended that you move the object to the recycle bin.
-> After you install the app in Application folder you have to bypass Gatekeeper to run this since I don't want to pay apple for opensource apps.
-> 
-> This will solve the occupation issue
-> 
-> `xattr -d com.apple.quarantine /Applications/LiveWallpaper.app` 
+A development build has been compiled and tested on Apple Silicon. The Commons preview and import flow has been exercised with a real media item, and rotation has been checked with test media. This is not a public release or a claim of full hardware coverage.
 
-Click the "OpenInFinder" button and it'll open a folder, you can place wallpapers in it.
+## System requirements
 
-> [!NOTE]
-> No dots should be contained in the file name, except the dot for extension!
-> 
-> ## Eg:
-> 
->  - file.1920x1080.mp4 ❌ ('.'s > 1)
-> 
->  - file-1920x1080.mp4 ✅ ('.'s = 1)
+The development build targets macOS 15 or later. Apple Silicon is the tested configuration; Intel support is not yet verified.
 
-> [!NOTE]
-> Currently support for `.mp4` and `.mov`
+## Roadmap
 
-> https://github.com/user-attachments/assets/3d82e07d-b6b9-4a7d-b6de-5dd05dff3128
+### Before the first public release
 
-## Bug reports
+- [ ] Verify playback and rotation on real landscape and portrait displays, including sleep, wake, and display reconnection.
+- [ ] Check that live playback, saved stills, and previews agree across scaling modes and monitor configurations.
+- [ ] Harden Discover downloads and imports for cancellation, low disk space, unsupported formats, and unavailable results.
+- [ ] Verify installation, upgrade, and macOS version compatibility; document the supported configurations.
 
-Post bugs with result of following command.
+### After the core features are stable
 
- `/Applications/LiveWallpaper.app/Contents/MacOS/LiveWallpaper` 
+- [ ] Add more Discover sources where a supported API and media permissions allow it.
+- [ ] Measure the performance and disk-space trade-offs of optional video optimization.
 
-## Gallery
+## Credits and license
 
-> ![Application](./asset/application.png)
+- **Original idea and engine:** [Bios thusvill](https://github.com/thusvill), author of LiveWallpaperMacOS.
+- **LiveTausta redesign concept:** [viksapi2k](https://github.com/viksapi2k).
+- **Implementation of the LiveTausta changes:** Codex.
 
-> ## This is a static image, currently LiveWallpaper doesn't support videos on the lock screen.
-> ![lockscreen](./asset/lockscreen.png)
-
-> ![settings](./asset/settings.png)
-
-> https://github.com/user-attachments/assets/36fb169e-b7cc-4489-9459-dab07c8dd2c6
-
-
-
-
-> # Performance
-> ![p1](./asset/preformance1.png)
-> ![p2](./asset/preformance2.png)
-> ![p3](./asset/preformance3.png)
-
-
-<!-- ## Gallery
-> <img width="185" height="134" alt="Screenshot 2025-11-30 at 1 52 01 PM" src="https://github.com/user-attachments/assets/0c91fb29-e729-485b-8f93-7080aed68881" />
-> <img width="185" height="134" alt="Screenshot 2025-11-30 at 1 51 53 PM" src="https://github.com/user-attachments/assets/7848d2fd-8cc4-4271-a4c0-2868bdf00422" />
- 
-
-
-
-> ![Screenshot 2025-05-15 at 6 46 35 AM](https://github.com/user-attachments/assets/167b0c08-454f-4d53-9e65-8798aed6459f)
-
-> <img width="2560" height="1600" alt="Screenshot 2025-11-30 at 1 52 34 PM" src="https://github.com/user-attachments/assets/79a24ed8-cc5a-4246-87d0-9c93e04766f2" />
-
-> <img width="2560" height="1600" alt="Screenshot 2025-11-30 at 1 54 35 PM" src="https://github.com/user-attachments/assets/10466b02-77d5-4814-9fb7-a865e62a41ba" />
-
- 
-
-> https://github.com/user-attachments/assets/748c7078-1f99-4182-876f-08aa59d2bc63 -->
- 
-
-For licensing details, see [LICENSE](LICENSE).
+The fork is based on LiveWallpaperMacOS at commit [`bec6b3f`](https://github.com/thusvill/LiveWallpaperMacOS/commit/bec6b3f3e33a828cecc9de656090004ae018b519) and retains its copyright and license notices. The code is licensed under **GPL-3.0-or-later**; see [LICENSE](LICENSE). Wallpapers are covered by their own licenses.
