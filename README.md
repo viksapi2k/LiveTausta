@@ -2,7 +2,7 @@
 
 Live video wallpapers for macOS, with a native gallery and per-display controls.
 
-> **Project status: private development.** LiveTausta is not publicly available yet. The project will be published once its maintainer is confident that the core features work as intended. There is no release date or public download at this stage.
+> **Project status: private development.** LiveTausta is not publicly available yet. The project will be published once I'll be confident that the core features work as intended. There is no release date or public download at this stage.
 
 LiveTausta is a fork of [LiveWallpaperMacOS](https://github.com/thusvill/LiveWallpaperMacOS), not a new wallpaper engine. Under the hood, it keeps the original project's macOS wallpaper daemon and AVFoundation playback, then extends them with a SwiftUI interface, a wallpaper library, per-display previews and controls, and a native Discover catalog.
 
@@ -16,7 +16,7 @@ LiveTausta is a fork of [LiveWallpaperMacOS](https://github.com/thusvill/LiveWal
 
 <img width="1106" height="748" alt="discover-earlier-build" src="https://github.com/user-attachments/assets/8709b51e-f162-47da-a500-ca007449ad45" />
 
-- **Settings:** [Screenshot to be added]
+- **Settings:**
 
 <img width="1106" height="748" alt="settings" src="https://github.com/user-attachments/assets/a1ca3ea8-8eec-4df5-ba3f-5ebbd5a0be3f" />
 
