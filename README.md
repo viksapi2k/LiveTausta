@@ -10,15 +10,15 @@ LiveTausta is a fork of [LiveWallpaperMacOS](https://github.com/thusvill/LiveWal
 
 - **My Library / display setup:**
 
-<img width="1106" height="748" alt="wallpaper-inspector" src="https://github.com/user-attachments/assets/deced7b3-f094-4d59-be17-f7c95563ad90" />
+<img width="1313" height="821" alt="Library" src="https://github.com/user-attachments/assets/10e8f02d-0f2b-4fcb-95c1-07df9654b263" />
 
 - **Discover:**
 
-<img width="1106" height="748" alt="discover-earlier-build" src="https://github.com/user-attachments/assets/8709b51e-f162-47da-a500-ca007449ad45" />
+<img width="1315" height="821" alt="Discover" src="https://github.com/user-attachments/assets/1b6be5c4-a2af-4436-b220-1e94068ed949" />
 
 - **Settings:**
 
-<img width="1106" height="748" alt="settings" src="https://github.com/user-attachments/assets/a1ca3ea8-8eec-4df5-ba3f-5ebbd5a0be3f" />
+<img width="1315" height="821" alt="Settings" src="https://github.com/user-attachments/assets/c588382f-402f-41e8-bf36-9baea646f698" />
 
 ## What works in the current development build
 
