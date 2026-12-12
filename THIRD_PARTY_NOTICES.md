@@ -4,7 +4,7 @@
 
 - **Author:** Jesse Beder and contributors
 - **Source:** https://github.com/jbeder/yaml-cpp
-- **Revision:** <commit used to build this release>
+- **Revision:** [`bbf8bdb`](https://github.com/jbeder/yaml-cpp/commit/bbf8bdb087bb3f3621ca0a5ace06047805f4e9f3)
 - **License:** MIT
 - **Usage:** YAML parsing in the inherited LiveWallpaperMacOS code.
 
