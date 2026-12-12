@@ -1,5 +1,7 @@
 # LiveTausta
 
+[English](README.md) · [Русский](README.ru.md) · [简体中文](README.zh-Hans.md)
+
 Live video wallpapers for macOS, with a native gallery and per-display controls.
 
 > **Project status: private development.** LiveTausta is not publicly available yet. This repository is public, but the LiveTausta changes and builds are not yet available. The project will be published once I'll be confident that the core features work as intended. There is no release date or public download at this stage.
