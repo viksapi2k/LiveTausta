@@ -22,31 +22,11 @@ LiveTausta is a fork of [LiveWallpaperMacOS](https://github.com/thusvill/LiveWal
 
 ## What works in the current development build
 
-- **Local wallpapers:** Import MP4 and MOV files, organize them with Favorites and Collections, and adjust wallpaper settings from the inspector.
-- **Display controls:** See your monitor layout and wallpaper previews, configure displays independently.
-- **Native interface:** A SwiftUI sidebar, a grouped settings styled after macOS System Settings.
-- **Discover:** Search and preview videos from Wikimedia Commons in a native catalog, then download supported media into the library without applying it automatically. Imports are limited to compatible media with identifiable eligible licenses and retain source and attribution information.
-- **Optional 30 FPS playback:** Create a cached copy at up to 30 FPS while preserving the original file. The mode is not a guarantee of lower power consumption.
-
-A development build has been compiled and tested on Apple Silicon. The Commons preview and import flow has been exercised with a real media item, and rotation has been checked with test media. This is not a public release or a claim of full hardware coverage.
+- Check the [LiveTausta Dev Board](https://github.com/users/viksapi2k/projects/1/)
 
 ## System requirements
 
 The development build targets macOS 15 or later. Apple Silicon is the tested configuration; Intel support is not yet verified.
-
-## Roadmap
-
-### Before the first public release
-
-- [ ] Verify playback and rotation on real landscape and portrait displays, including sleep, wake, and display reconnection.
-- [ ] Check that live playback, saved stills, and previews agree across scaling modes and monitor configurations.
-- [ ] Harden Discover downloads and imports for cancellation, low disk space, unsupported formats, and unavailable results.
-- [ ] Verify installation, upgrade, and macOS version compatibility; document the supported configurations.
-
-### After the core features are stable
-
-- [ ] Add more Discover sources where a supported API and media permissions allow it.
-- [ ] Measure the performance and disk-space trade-offs of optional video optimization.
 
 ## Credits and license
 
