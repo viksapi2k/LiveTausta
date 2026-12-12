@@ -1,84 +1,47 @@
-> [!NOTE]
-> ## 我将把 Objective C++ 的 UI 逐步改造成 SwiftUI，但 `daemon` 不会改变。
+# LiveTausta
 
-# macOS 14+ 动态壁纸应用 LiveWallpaper
+适用于 macOS 的动态视频壁纸应用，提供原生壁纸库和独立的多显示器控制。
 
-**语言：** [English](README.md) | 简体中文
+> **项目状态：非公开开发中。** LiveTausta 尚未公开发布。此仓库是公开的，但 LiveTausta 的改动和构建版本暂未公开。等我确认核心功能都能按预期工作后，就会发布。目前没有公布发布日期，也不提供公开下载。
 
-![Roller](./asset/livewall.png)
+LiveTausta 是 [LiveWallpaperMacOS](https://github.com/thusvill/LiveWallpaperMacOS) 的分支，并未另写一套壁纸引擎。它沿用了原项目的 macOS 壁纸守护进程和基于 AVFoundation 的播放功能，在此基础上加入了 SwiftUI 界面、壁纸库、各显示器的独立预览和控制，以及原生的「发现」目录。
 
-这是一个面向 macOS 14+ 的开源动态壁纸应用。
+## 截图
 
-## 使用 Homebrew 安装
+- **我的壁纸库 / 显示器布局：**
 
-在终端运行：`brew tap thusvill/livewallpaper && brew install --cask livewallpaper`
+<img width="1313" height="821" alt="壁纸库" src="https://github.com/user-attachments/assets/10e8f02d-0f2b-4fcb-95c1-07df9654b263" />
 
-## 从源码编译安装
+- **发现：**
 
-- macOS 14+
-- git
-- Xcode
-- CMake
+<img width="1315" height="821" alt="发现" src="https://github.com/user-attachments/assets/1b6be5c4-a2af-4436-b220-1e94068ed949" />
 
-运行：
-`git clone https://github.com/thusvill/LiveWallpaperMacOS.git && cd LiveWallpaperMacOS && mkdir -p build && cd build && cmake .. && make -j$(sysctl -n hw.ncpu)`
+- **设置：**
 
-## DMG 安装指南
+<img width="1315" height="821" alt="设置" src="https://github.com/user-attachments/assets/c588382f-402f-41e8-bf36-9baea646f698" />
 
-> [!IMPORTANT]
-> ## 修复 “LiveWallpaper.app” 已损坏，无法打开。建议你将该对象移到废纸篓。
-> 将应用安装到 Applications 文件夹后，你需要绕过 Gatekeeper 才能运行（因为我不想为开源应用给 Apple 付费）。
->
-> 这也会解决占用问题：
->
-> `xattr -d com.apple.quarantine /Applications/LiveWallpaper.app`
+## 当前开发版本已支持的功能
 
-点击 “OpenInFinder” 按钮会打开一个文件夹，你可以把壁纸文件放进去。
+- 请查看 [LiveTausta 开发看板](https://github.com/users/viksapi2k/projects/1/)。
 
-> [!NOTE]
-> 文件名中不要包含多个点号（扩展名的点号除外）！
->
-> ## 例如：
->
-> - file.1920x1080.mp4 ❌（点号数量 > 1）
-> - file-1920x1080.mp4 ✅（点号数量 = 1）
+## 系统要求
 
-> [!NOTE]
-> 目前支持 `.mp4` 和 `.mov`
+开发版本面向 macOS 15 或更高版本。目前已在配备 Apple 芯片的 Mac 上进行测试，尚未验证对 Intel Mac 的支持。
 
-> https://github.com/user-attachments/assets/3d82e07d-b6b9-4a7d-b6de-5dd05dff3128
+## 致谢与许可证
 
-## 图库
+- **原始创意与引擎：** [Bios thusvill](https://github.com/thusvill)，LiveWallpaperMacOS 的作者。
+- **LiveTausta 的重新设计构想：** [viksapi2k](https://github.com/viksapi2k)。
 
-> ![Application](./asset/application.png)
+### 可选的外部工具
 
-> ## 这是静态图片，目前 LiveWallpaper 不支持锁屏播放视频。
-> ![lockscreen](./asset/lockscreen.png)
+这些工具不随 LiveTausta 一起分发，使用本地视频壁纸也不需要安装它们。它们需单独安装，仅供相应的集成功能使用。
 
-> ![settings](./asset/settings.png)
+- **[SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)**（Valve）：Steam 命令行客户端，用于下载受支持的 Wallpaper Engine 创意工坊内容。
+- **[yt-dlp](https://github.com/yt-dlp/yt-dlp)**（pukkandan 和 [yt-dlp 贡献者](https://github.com/yt-dlp/yt-dlp/blob/master/CONTRIBUTORS)）：可选的媒体导入工具。
+- **[Telluride](https://github.com/frostwire/telluride)**（FrostWire 团队）：另一款可选的媒体导入工具。
 
-> https://github.com/user-attachments/assets/36fb169e-b7cc-4489-9459-dab07c8dd2c6
+LiveTausta 与 Valve、yt-dlp 或 FrostWire 均无隶属关系。
+- **LiveTausta 改动的实现：** Codex。
 
-> # 性能
-> ![p1](./asset/preformance1.png)
-> ![p2](./asset/preformance2.png)
-> ![p3](./asset/preformance3.png)
-> # 多显示器支持
-
-> https://github.com/user-attachments/assets/9575873c-79e6-4eba-a7a5-9408b2cc4ed0
-
-<!--
-## 图库
-> <img width="185" height="134" alt="Screenshot 2025-11-30 at 1 52 01 PM" src="https://github.com/user-attachments/assets/0c91fb29-e729-485b-8f93-7080aed68881" />
-> <img width="185" height="134" alt="Screenshot 2025-11-30 at 1 51 53 PM" src="https://github.com/user-attachments/assets/7848d2fd-8cc4-4271-a4c0-2868bdf00422" />
-
-> ![Screenshot 2025-05-15 at 6 46 35 AM](https://github.com/user-attachments/assets/167b0c08-454f-4d53-9e65-8798aed6459f)
-
-> <img width="2560" height="1600" alt="Screenshot 2025-11-30 at 1 52 34 PM" src="https://github.com/user-attachments/assets/79a24ed8-cc5a-4246-87d0-9c93e04766f2" />
-
-> <img width="2560" height="1600" alt="Screenshot 2025-11-30 at 1 54 35 PM" src="https://github.com/user-attachments/assets/10466b02-77d5-4814-9fb7-a865e62a41ba" />
-
-> https://github.com/user-attachments/assets/748c7078-1f99-4182-876f-08aa59d2bc63
--->
-
-许可协议请参见 [LICENSE](LICENSE)。
+本分支基于 LiveWallpaperMacOS 的提交 [`bec6b3f`](https://github.com/thusvill/LiveWallpaperMacOS/commit/bec6b3f3e33a828cecc9de656090004ae018b519)，并保留原项目的版权和许可声明。代码采用 **GPL-3.0-or-later** 许可证，详见 [LICENSE](LICENSE)。壁纸适用各自的许可证。
