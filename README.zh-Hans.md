@@ -1,5 +1,7 @@
 # LiveTausta
 
+[English](README.md) · [Русский](README.ru.md) · [简体中文](README.zh-Hans.md)
+
 适用于 macOS 的动态视频壁纸应用，提供原生壁纸库和独立的多显示器控制。
 
 > **项目状态：非公开开发中。** LiveTausta 尚未公开发布。此仓库是公开的，但 LiveTausta 的改动和构建版本暂未公开。等我确认核心功能都能按预期工作后，就会发布。目前没有公布发布日期，也不提供公开下载。
