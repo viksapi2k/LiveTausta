@@ -41,9 +41,9 @@ LiveTausta 是 [LiveWallpaperMacOS](https://github.com/thusvill/LiveWallpaperMac
 
 - **[SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)**（Valve）：Steam 命令行客户端，用于下载受支持的 Wallpaper Engine 创意工坊内容。
 - **[yt-dlp](https://github.com/yt-dlp/yt-dlp)**（pukkandan 和 [yt-dlp 贡献者](https://github.com/yt-dlp/yt-dlp/blob/master/CONTRIBUTORS)）：可选的媒体导入工具。
-- **[Telluride](https://github.com/frostwire/telluride)**（FrostWire 团队）：另一款可选的媒体导入工具。
+- **[FFmpeg](https://ffmpeg.org/)**（FFmpeg 项目）：可选的命令行工具，用于将视频转换为适合壁纸播放的格式。
 
-LiveTausta 与 Valve、yt-dlp 或 FrostWire 均无隶属关系。
+LiveTausta 与 Valve、yt-dlp 或 FFmpeg 项目均无隶属关系。
 - **LiveTausta 改动的实现：** Codex。
 
 本分支基于 LiveWallpaperMacOS 的提交 [`bec6b3f`](https://github.com/thusvill/LiveWallpaperMacOS/commit/bec6b3f3e33a828cecc9de656090004ae018b519)，并保留原项目的版权和许可声明。代码采用 **GPL-3.0-or-later** 许可证，详见 [LICENSE](LICENSE)。壁纸适用各自的许可证。

@@ -41,9 +41,9 @@ These tools are not bundled with LiveTausta and are not required to use local vi
 
 - **[SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)** by Valve: the Steam command-line client used for supported Wallpaper Engine Workshop downloads.
 - **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** by pukkandan and the [yt-dlp contributors](https://github.com/yt-dlp/yt-dlp/blob/master/CONTRIBUTORS): an optional media import tool.
-- **[Telluride](https://github.com/frostwire/telluride)** by the FrostWire team: an optional alternative media import tool.
+- **[FFmpeg](https://ffmpeg.org/)** by the FFmpeg project: an optional command-line tool used to convert videos for wallpaper playback.
 
-LiveTausta is not affiliated with Valve, yt-dlp, or FrostWire.
+LiveTausta is not affiliated with Valve, yt-dlp, or the FFmpeg project.
 - **Implementation of the LiveTausta changes:** Codex.
 
 The fork is based on LiveWallpaperMacOS at commit [`bec6b3f`](https://github.com/thusvill/LiveWallpaperMacOS/commit/bec6b3f3e33a828cecc9de656090004ae018b519) and retains its copyright and license notices. The code is licensed under **GPL-3.0-or-later**; see [LICENSE](LICENSE). Wallpapers are covered by their own licenses.

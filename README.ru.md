@@ -41,9 +41,9 @@ LiveTausta — форк [LiveWallpaperMacOS](https://github.com/thusvill/LiveWal
 
 - **[SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD)** от Valve: консольный клиент Steam для загрузки поддерживаемых материалов из мастерской Wallpaper Engine.
 - **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** от pukkandan и [участников проекта yt-dlp](https://github.com/yt-dlp/yt-dlp/blob/master/CONTRIBUTORS): необязательный инструмент для импорта медиафайлов.
-- **[Telluride](https://github.com/frostwire/telluride)** от команды FrostWire: альтернативный инструмент для импорта медиафайлов.
+- **[FFmpeg](https://ffmpeg.org/)** от команды проекта FFmpeg: необязательная консольная утилита для конвертации видео в формат, подходящий для воспроизведения обоев.
 
-LiveTausta не связана с Valve, yt-dlp или FrostWire.
+LiveTausta не связана с Valve, yt-dlp или проектом FFmpeg.
 - **Реализация изменений LiveTausta:** Codex.
 
 Форк основан на коммите LiveWallpaperMacOS [`bec6b3f`](https://github.com/thusvill/LiveWallpaperMacOS/commit/bec6b3f3e33a828cecc9de656090004ae018b519) и сохраняет уведомления об авторских правах и лицензии оригинального проекта. Код распространяется по лицензии **GPL-3.0-or-later**, см. [LICENSE](LICENSE). У обоев свои лицензии.
